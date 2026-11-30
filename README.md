@@ -15,6 +15,9 @@ I dropped the video file in Github so that you can have a peak: Recording 2026-1
 
 ## Latest development update
 
+**29 November 2026 — Road to V1.0:** Multi-race gameplay, recovered original music and sound effects, bridge/logo/timer fixes, an FPS overlay and the startup-beep correction are working in tested scenarios. Stage 97 completed its diagnostic game-loop run; standalone packaging, persistent saves, controller testing and further compatibility work remain. See the [release and enhancement roadmap](CRUISN_USA_ROADMAP.md) for the planned Windows/Linux/macOS builds and optional widescreen, higher FPS, graphics and audio features.
+
+
 **25 November 2026:** The experimental native PC build has progressed into racing gameplay. Audio research has identified 173 original SSEQ records and exercised the recompiled synthesizer's allocation path through 37 allocations in detached-memory tests. Original sound-manager initialization and game-controlled audio remain incomplete. See the [detailed development update](docs/development-update-2026-11-25.md) for verified results, limitations and next milestones.
 
 ## Progress
