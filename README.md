@@ -15,6 +15,19 @@ I dropped the video file in Github so that you can have a peak: Recording 2026-1
 
 ## Latest development update
 
+**9 December 2026 — Native builds working; preparing v0.1.0 Alpha**
+
+The original game is now playable in privately tested native Windows and Linux builds, including original music and sound effects, persistent saves, career progression and controls. An Easy tour has been completed, including the credits and secret blue car unlock.
+
+All **1,332 tracked function artifacts** and **104/104 reduced-baseline source files** now match the private reference exactly. The Linux build dependency audit also passed for all 30 translation units, allowing 13 historical source copies to be excluded from that configuration.
+
+We are currently consolidating the ROM-generation tools into a reproducible workflow, followed by automated builds, installation and regression testing, and licensing/provenance review.
+
+**Public testing:** v0.1.0 Alpha is planned for Windows x64 and Linux, with **January 2027 as a provisional planning window** (early 2027), not a confirmed release date. macOS will follow subject to platform validation. Players will need their own legally obtained compatible ROM; no public alpha download is available yet.
+
+Read the [full December 9 development update](docs/development-update-2026-12-09.md) and [updated release roadmap](CRUISN_USA_ROADMAP.md) for milestones, remaining release gates, known limitations and planned community testing.
+
+
 **29 November 2026 — Road to V1.0:** Multi-race gameplay, recovered original music and sound effects, bridge/logo/timer fixes, an FPS overlay and the startup-beep correction are working in tested scenarios. Stage 97 completed its diagnostic game-loop run; standalone packaging, persistent saves, controller testing and further compatibility work remain. See the [release and enhancement roadmap](CRUISN_USA_ROADMAP.md) for the planned Windows/Linux/macOS builds and optional widescreen, higher FPS, graphics and audio features.
 
 
