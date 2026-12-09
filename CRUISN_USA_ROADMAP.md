@@ -1,6 +1,20 @@
 # Cruis'n USA Recompiled — Road to V1.0
 
-**Development update — November 29, 2026**
+**Development update — December 9, 2026**
+
+Private Windows and Linux native builds are playable in tested scenarios, with original audio, persistent saves and controls. All 1,332 tracked function artifacts and all 104 files in the reduced source baseline now match the frozen reference hashes. The Linux preprocessing audit verified that 13 historical source copies can be excluded from that build configuration.
+
+Current focus: consolidate the ROM-based generation process, remove dependencies on historical generated sources, automate desktop builds and prepare an easy installation workflow. See the [December 9 development report](docs/development-update-2026-12-09.md) for achievements, limitations and tester priorities.
+
+## v0.1.0 Alpha — first community preview
+
+- Initial targets: Windows x64 and Linux. macOS follows when platform validation and community testing are available.
+- Original N64 experience first; optional enhancements are deferred.
+- Local generation from a compatible, legally obtained user-supplied ROM; no ROM or extracted commercial assets bundled.
+- Release gates: clean reproducible generation, automated compilation, regression and installation tests, and source provenance/licensing/distribution review.
+- **Tentative planning window: January 2027 (early 2027).** No confirmed release date or public alpha download yet; timing depends on the release gates.
+
+## Previous milestone — November 29, 2026
 
 The experimental native build now runs multi-race gameplay with original music and sound effects. The Golden Gate bridge defect, Nintendo logo seam and frozen countdown timer have been addressed in tested scenarios. The startup beep is gone in the latest listening test. An FPS overlay is working (roughly 25–29 FPS observed during racing).
 
@@ -43,10 +57,17 @@ Current development pin: Cruis'n USA (USA) (Rev 2), V1.2, big-endian .z64, SHA-2
 Players must supply their own legally obtained compatible ROM. No ROM, extracted commercial assets, or captures will be bundled in new release packages. Recompiled code and binaries require their own provenance/rights review; local ROM-derived generation may be required. Review all third-party licenses (including N64Recomp, SDL and Mupen64Plus RSP HLE) before release. This is an unofficial fan project.
 
 ## Next development stages
-- 98: Source inventory and consolidation, native initialization in place of debugger startup, controller visibility and input audit.
-- 99: Native audio and persistent saves, settings and controls.
-- 100: Cross-platform builds and first native Windows executable.
-- 101: Release-candidate testing and corrections.
-- 102: Public V1.0 only after validation and licensing gates.
+| Stage | Objective | Status (December 9) |
+| --- | --- | --- |
+| 98–99 | Native initialization, audio, saves, controls and runtime testing | Completed in tested scenarios |
+| 100A–D | Private Windows and Linux native builds | Tested |
+| 100E5C3 | Function reconstruction and private source assembly | Complete: 1,332 functions and 117 source files |
+| 100E5C4A–F | Archive-free local assembly, Linux dependency audit and restricted baseline recovery | Complete: 104/104 reduced baseline files |
+| 100E5C4G+ | Consolidated generator inputs and independent clean regeneration | In progress |
+| 100E6 | Automated Windows/Linux compilation and regression testing | Pending |
+| 100E7 | Simple installation/launcher and ROM validation | Pending |
+| 100E8 | Licensing, provenance, source/build documentation | Pending |
+| 100E9 | Final distribution review and v0.1.0 Alpha | Pending |
+| 101+ | Community feedback, corrections and optional enhancements toward V1.0 | Planned |
 
-Stage numbers are working milestones, not a fixed schedule.
+Stage numbers are working milestones, not a fixed schedule. Source hash equality does not establish independent regeneration, complete gameplay equivalence or licensing clearance. Stable V1.0 follows alpha feedback and broader validation.
